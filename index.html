@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Supstagram</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+<div class="container">
+  <header><h1>Supstagram</h1><button id="themeToggle" class="theme-btn">☀️</button></header>
+  <div id="auth" class="card">
+    <h3>Sign in / Sign up</h3>
+    <input id="email" placeholder="Email"><input id="password" placeholder="Password" type="password"><br>
+    <button id="signin">Sign in</button><button id="signup">Sign up</button>
+  </div>
+  <div id="app" style="display:none;">
+    <section id="stories" class="card"></section>
+    <section id="feed" class="card"><h3>Feed</h3><div id="posts"></div></section>
+    <section id="reels" class="card" style="display:none;"><h3>Reels</h3><div id="reelContainer"></div></section>
+    <section id="profile" class="card" style="display:none;"><h3>Profile</h3><div id="profileContent"></div></section>
+    <footer>Credit: Arunjagadish1234@gmail.com</footer>
+  </div>
+</div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
